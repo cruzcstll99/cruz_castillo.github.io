@@ -44,6 +44,11 @@ nav{
   width:40px ;
   vertical-align: middle;
 }
+.piojo {
+  width: 350px;
+  height: auto;
+  
+}
 
 nav ul{
   display: flex;
@@ -137,6 +142,20 @@ h3{
   max-width: 75%;
   margin-top: 15%;
   border-radius: 150px;
+}
+.chivasgif img{
+   display: block;
+  margin: 0 auto; /* Automatically centers it */
+  max-width: 75%;
+  margin-top: 15%;
+  border-radius: 25px;
+}
+.piojoimg{
+  display: block;
+  margin: 0 auto; /* Automatically centers it */
+  max-width: 90%;
+  margin-top: 5%;
+  border-radius: 25px;
 }
 .contact-button:hover {
     color:  #a999a2 /* Example: making it turn red like the "Talks" text on hover */
